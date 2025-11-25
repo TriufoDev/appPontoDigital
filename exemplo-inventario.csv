@@ -1,0 +1,12 @@
+| Código | Nome | Código de Barras | Quantidade | Categoria | Unidade | Preço | Localização | Observações |
+|--------|------|------------------|------------|-----------|---------|-------|-------------|-------------|
+| PROD001 | Parafuso M6 x 20mm | 7891234567890 | 500 | Ferragens | un | 0.35 | Prateleira A1 | Aço inox |
+| PROD002 | Tinta Acrílica Branca | 7891234567891 | 45 | Tintas | L | 89.90 | Depósito B | 18 litros |
+| PROD003 | Cimento CP-II 50kg | 7891234567892 | 120 | Construção | sc | 32.50 | Galpão 1 | Lote 2024/01 |
+| PROD004 | Serra Circular 7.1/4 | 7891234567893 | 8 | Ferramentas | un | 245.00 | Vitrine | Com garantia |
+| PROD005 | Cabo Elétrico 2.5mm | 7891234567894 | 850 | Elétrica | m | 3.80 | Prateleira C2 | Rolo 100m |
+| PROD006 | Torneira Monocomando | 7891234567895 | 25 | Hidráulica | un | 128.90 | Prateleira D3 | Cromada |
+| PROD007 | Lixadeira Orbital | 7891234567896 | 6 | Ferramentas | un | 189.00 | Depósito A | 220V |
+| PROD008 | Argamassa AC-II 20kg | 7891234567897 | 200 | Construção | sc | 18.50 | Galpão 1 | Interior/Exterior |
+| PROD009 | Disjuntor 20A | 7891234567898 | 80 | Elétrica | un | 12.50 | Prateleira E1 | Bipolar |
+| PROD010 | Telha Colonial | 7891234567899 | 3000 | Construção | un | 4.20 | Pátio Externo | Cerâmica |

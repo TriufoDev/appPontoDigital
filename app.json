@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Inventário Inteligente",
+    "slug": "app-inventario",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.inventario.app"
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.inventario.app"
+    },
+    "web": {},
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Permitir que $(PRODUCT_NAME) acesse sua câmera para escanear produtos"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "4945be64-52d2-42f8-b382-29e1c55c820e"
+      }
+    }
+  }
+}
